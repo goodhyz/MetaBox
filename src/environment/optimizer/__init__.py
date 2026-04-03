@@ -29,3 +29,5 @@ from .psorlns_optimizer import PSORLNS_Optimizer
 from .l2t_optimizer import L2T_Optimizer
 from .madac_optimizer import MADAC_Optimizer
 from .opro_optimizer import OPRO_Optimizer
+from .harlde_optimizer import HARLDE_Optimizer
+from .amde_optimizer import AMDE_Optimizer

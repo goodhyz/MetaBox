@@ -22,3 +22,5 @@ from .l2t import L2T
 from .madac import MADAC
 from .rnnopt import RNNOPT
 from .opro import OPRO
+from .harlde import HARLDE
+from .amde import AMDE
