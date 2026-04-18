@@ -38,8 +38,7 @@ from .environment.optimizer import (
     LGA_Optimizer,
     PSORLNS_Optimizer,
     L2T_Optimizer,
-    HARLDE_Optimizer,
-    AMDE_Optimizer
+    RLDEAFL_T_Optimizer
 )
 
 from .baseline.bbo import (
@@ -79,8 +78,7 @@ from .baseline.metabbo import (
     L2T,
     MADAC,
     RNNOPT,
-    HARLDE,
-    AMDE
+    RLDEAFL_T
 )
 
 

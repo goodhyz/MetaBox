@@ -48,8 +48,7 @@ from .environment.optimizer import (
     MADAC_Optimizer,
     LGA_Optimizer,
     OPRO_Optimizer,
-    HARLDE_Optimizer,
-    AMDE_Optimizer
+    RLDEAFL_T_Optimizer
 )
 
 from .baseline.bbo import (
@@ -91,8 +90,7 @@ from .baseline.metabbo import (
     MADAC,
     RNNOPT,
     OPRO,
-    HARLDE,
-    AMDE
+    RLDEAFL_T
 )
 
 def cal_t0(dim, fes):
