@@ -9,3 +9,5 @@
 src/output/
 src/ray_tmp/
 src/agent_model
+.cursor/
+papers_md/
